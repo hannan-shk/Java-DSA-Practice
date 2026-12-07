@@ -14,9 +14,21 @@ public class Polymorphism {
         c1.draw();
 
         doDrawingStuff(c1);
+
+        System.out.println(c1 instanceof Shape);
+
+
 //        doDrawingStuff(new Shape());
 
 //        Down casting
+
+
+        Shape s = new Rect();
+
+        Rect r1 = (Rect) s;
+
+        r1.draw();
+
 
 //        Rect r = new Rect();
 //        doDrawingStuff(r);
