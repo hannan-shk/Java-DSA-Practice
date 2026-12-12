@@ -6,4 +6,8 @@ public class Animal {
         System.out.println("Animal is making sound");
     }
 
+    void walk() {
+        System.out.println("Animal is Walking");
+    }
+
 }

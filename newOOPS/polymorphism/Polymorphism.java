@@ -18,6 +18,7 @@ public class Polymorphism {
 
         for (Animal animal : animals) {
             animal.sound();
+            animal.walk();
         }
 
     }
