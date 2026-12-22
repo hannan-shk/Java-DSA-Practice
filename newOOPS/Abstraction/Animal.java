@@ -2,13 +2,16 @@ package newOOPS.Abstraction;
 
 abstract public class Animal {
 
+    final int fangs;
+
     static public int eyes = 2;
 
     public int teeth;
 
-    public Animal(int t) {
+    public Animal(int t, int f) {
 
         this.teeth = t;
+        this.fangs = f;
 
     }
 
